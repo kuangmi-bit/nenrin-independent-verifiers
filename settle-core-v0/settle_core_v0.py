@@ -365,7 +365,7 @@ def record_sha256(record):
 
 
 def body_digest(record):
-    body = {k: v for k, v in record.items() if k != "anchor"}
+    body = {k: v for k, v in record.items() if k != "anchor" and not k.startswith("_")}
     return hashlib.sha256(canon_bytes(body)).digest()
 
 

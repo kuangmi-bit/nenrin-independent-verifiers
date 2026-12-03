@@ -1,0 +1,20 @@
+{
+ "bond_outcome": "undetermined",
+ "contract_sha256": "03f66277f9d3dcfc37f4c753b79792435a859455988d709e6320f01544cb82c7",
+ "deviation_codes": [],
+ "dispositions": {
+  "a73cca6ed6f7544926f49f7c17091e166f1f3caf4d56b7172a6039447ff2d541": "accepted"
+ },
+ "event_set": [
+  {
+   "height": 800002,
+   "kind": "execution",
+   "sha256": "a73cca6ed6f7544926f49f7c17091e166f1f3caf4d56b7172a6039447ff2d541"
+  }
+ ],
+ "status": "undetermined",
+ "underspecified_reasons": [
+  "parent_narrowing_failed"
+ ],
+ "verdict": "underspecified"
+}
